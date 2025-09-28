@@ -1,0 +1,15 @@
+# refer to the below linksto access the datasets used in the notebook:
+
+breast-cancer- https://www.kaggle.com/datasets/imtkaggleteam/breast-cancer?select=breast-cancer-wisconsin-data_data.csv 
+
+california_housing_test- https://www.kaggle.com/datasets/camnugent/california-housing-prices 
+
+credit_data- https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+diabetes- https://www.kaggle.com/datasets/akshaydattatraykhare/diabetes-dataset
+
+HousingData-
+https://www.kaggle.com/datasets/arunjangir245/boston-housing-dataset
+
+Placement_Data_Full_Prediction-
+https://www.kaggle.com/datasets/barkhaverma/placement-data-full-class
